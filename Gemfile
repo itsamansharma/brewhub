@@ -55,4 +55,4 @@ gem "jwt"
 gem "sidekiq"
 gem "redis"
 
-gem "rspec-rails", "~> 6.0"
+gem "rspec-rails", "~> 8.0"
